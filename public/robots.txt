@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.blackburn-couriers.co.uk/sitemap.xml
+Sitemap: https://www.burnley-couriers.co.uk/sitemap.xml

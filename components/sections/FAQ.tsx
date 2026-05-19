@@ -79,7 +79,7 @@ export default function FAQ() {
           </h2>
 
           <p className="text-lg text-gray-600">
-            Everything you need to know about our courier services in Blackburn
+            Everything you need to know about our courier services in Burnley
             and the surrounding areas.
           </p>
         </motion.div>

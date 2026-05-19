@@ -6,11 +6,11 @@ export function getLocalBusinessSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'CourierService',
-    '@id': `https://www.blackburn-couriers.co.uk/#business`,
+    '@id': `https://www.burnley-couriers.co.uk/#business`,
     name: COMPANY.name,
     alternateName: COMPANY.tradingName,
-    description: `Professional same-day courier service covering ${LOCATION.primary}, Darwen, and surrounding areas in ${LOCATION.region}. Collections within 60 minutes. Dedicated, direct delivery — no depots, no delays.`,
-    url: 'https://www.blackburn-couriers.co.uk',
+    description: `Professional same-day courier service covering ${LOCATION.primary}, Padiham, and surrounding areas in ${LOCATION.region}. Collections within 60 minutes. Dedicated, direct delivery — no depots, no delays.`,
+    url: 'https://www.burnley-couriers.co.uk',
     telephone: COMPANY.phone,
     email: COMPANY.email,
     address: {
@@ -23,8 +23,8 @@ export function getLocalBusinessSchema() {
     },
     geo: {
       '@type': 'GeoCoordinates',
-      latitude: 53.7533,
-      longitude: -2.3644,
+      latitude: 53.7893,
+      longitude: -2.2479,
     },
     areaServed: [
       // Primary areas with detailed coverage
@@ -58,8 +58,8 @@ export function getLocalBusinessSchema() {
       closes: '23:59',
     },
     priceRange: '££',
-    image: 'https://www.blackburn-couriers.co.uk/images/A2A Vans.jpg',
-    logo: 'https://www.blackburn-couriers.co.uk/images/Logo_Header.png',
+    image: 'https://www.burnley-couriers.co.uk/images/A2A Vans.jpg',
+    logo: 'https://www.burnley-couriers.co.uk/images/Logo_Header.png',
     sameAs: [COMPANY.mainSiteUrl],
     parentOrganization: {
       '@type': 'Organization',
@@ -116,7 +116,7 @@ export function getBreadcrumbSchema() {
         '@type': 'ListItem',
         position: 2,
         name: `Couriers in ${LOCATION.primary}`,
-        item: 'https://www.blackburn-couriers.co.uk',
+        item: 'https://www.burnley-couriers.co.uk',
       },
     ],
   };
@@ -131,7 +131,7 @@ export function getServiceSchema() {
     provider: {
       '@type': 'CourierService',
       name: COMPANY.name,
-      url: 'https://www.blackburn-couriers.co.uk',
+      url: 'https://www.burnley-couriers.co.uk',
     },
     areaServed: {
       '@type': 'City',
@@ -155,8 +155,8 @@ export function getWebPageSchema() {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     name: `Same-Day Couriers in ${LOCATION.primary} | ${COMPANY.tradingName}`,
-    description: `Professional same-day courier service covering ${LOCATION.primary}, Darwen, and surrounding areas. Collections within 60 minutes. Dedicated, direct delivery.`,
-    url: 'https://www.blackburn-couriers.co.uk',
+    description: `Professional same-day courier service covering ${LOCATION.primary}, Padiham, and surrounding areas. Collections within 60 minutes. Dedicated, direct delivery.`,
+    url: 'https://www.burnley-couriers.co.uk',
     isPartOf: {
       '@type': 'WebSite',
       name: COMPANY.tradingName,

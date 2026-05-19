@@ -17,22 +17,22 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Same-Day Couriers in Blackburn | A2A Couriers',
+  title: 'Same-Day Couriers in Burnley | A2A Couriers',
   description:
-    'Professional same-day courier service covering Blackburn, Darwen, and surrounding areas. Collections within 60 minutes. Dedicated, direct delivery — no depots, no delays.',
+    'Professional same-day courier service covering Burnley, Padiham, and surrounding areas. Collections within 60 minutes. Dedicated, direct delivery — no depots, no delays.',
   keywords:
-    'Blackburn courier, same day delivery Blackburn, courier service Blackburn, Darwen courier, BB1 courier, BB2 courier, BB3 courier, same day courier Lancashire',
+    'Burnley courier, same day delivery Burnley, courier service Burnley, Padiham courier, BB10 courier, BB11 courier, BB12 courier, same day courier Lancashire',
   openGraph: {
-    title: 'Same-Day Couriers in Blackburn | A2A Couriers',
+    title: 'Same-Day Couriers in Burnley | A2A Couriers',
     description:
-      'Professional same-day courier service covering Blackburn, Darwen, and surrounding areas. Collections within 60 minutes.',
+      'Professional same-day courier service covering Burnley, Padiham, and surrounding areas. Collections within 60 minutes.',
     type: 'website',
     locale: 'en_GB',
-    url: 'https://www.blackburn-couriers.co.uk',
-    siteName: 'A2A Couriers — Blackburn',
+    url: 'https://www.burnley-couriers.co.uk',
+    siteName: 'A2A Couriers — Burnley',
   },
   alternates: {
-    canonical: 'https://www.blackburn-couriers.co.uk',
+    canonical: 'https://www.burnley-couriers.co.uk',
   },
   robots: {
     index: true,
