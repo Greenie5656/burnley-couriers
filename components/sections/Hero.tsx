@@ -72,7 +72,7 @@ export default function Hero() {
               className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-4"
             >
               Same-Day Couriers{' '}
-              <span className="text-fresh-sky">in Blackburn</span>
+              <span className="text-fresh-sky">in Burnley</span>
             </motion.h1>
 
             {/* Subtitle */}
@@ -142,8 +142,8 @@ export default function Hero() {
               transition={{ delay: 0.7 }}
               className="text-lg text-white/90"
             >
-              Your local same-day courier specialists covering Blackburn,
-              Darwen, and all surrounding areas. Urgent, time-sensitive, and
+              Your local same-day courier specialists covering Burnley,
+              Padiham, and all surrounding areas. Urgent, time-sensitive, and
               secure from collection to delivery.
             </motion.p>
           </motion.div>

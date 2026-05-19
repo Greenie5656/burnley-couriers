@@ -53,12 +53,12 @@ export default function AreasWeCover() {
           </span>
 
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
-            Areas We Cover in Blackburn &amp; Darwen
+            Areas We Cover in Burnley &amp; Padiham
           </h2>
 
           <p className="text-lg text-white/70 max-w-2xl mx-auto">
             Based just minutes away in Accrington, we provide fast same-day
-            collections and deliveries across every part of Blackburn, Darwen,
+            collections and deliveries across every part of Burnley, Padiham,
             and the surrounding towns and villages.
           </p>
         </motion.div>

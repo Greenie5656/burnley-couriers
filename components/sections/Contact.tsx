@@ -58,7 +58,7 @@ export default function Contact() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...formData,
-          _subject: `Blackburn Courier Enquiry from ${formData.name}`,
+          _subject: `Burnley Courier Enquiry from ${formData.name}`,
         }),
       });
 
@@ -346,7 +346,7 @@ export default function Contact() {
                         value={formData.collection}
                         onChange={handleChange}
                         className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-fresh-sky focus:ring-2 focus:ring-fresh-sky/20 outline-none transition-all text-brand-black"
-                        placeholder="e.g. BB1 5AH or Blackburn"
+                        placeholder="e.g. BB11 1AA or Burnley"
                       />
                     </div>
 

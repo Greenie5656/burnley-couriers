@@ -40,12 +40,12 @@ export default function Services() {
             What We Do
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-french-blue mb-4">
-            Courier Services in Blackburn
+            Courier Services in Burnley
           </h2>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             From urgent same-day collections to nationwide delivery, we provide
             a fast, reliable, and fully dedicated courier service across
-            Blackburn, Darwen, and the whole of Lancashire.
+            Burnley, Padiham, and the whole of Lancashire.
           </p>
         </motion.div>
 
